@@ -37,7 +37,12 @@ See `BUILDING.md`.
 
 ## Credits and Permissions
 
-Custom Markers is by rijosan, whose page allows modification. Untarnished UI is by its author. This patch contains no files from either.
+This patch contains no files from either mod.
+
+- [Custom Markers - Mini Map - Loot Beams](https://www.nexusmods.com/skyrimspecialedition/mods/191027) by rijosan: not granted on the Nexus page for this kind of patch
+- [Untarnished UI](https://www.nexusmods.com/skyrimspecialedition/mods/75188) by Vor: only its colours are matched, no permission needed
+
+Permission still needed: Custom Markers - Mini Map - Loot Beams.
 
 ## License
 
