@@ -33,7 +33,7 @@ See `BUILDING.md`.
 ## Verification Status
 
 - Offline, on the pinned Custom Markers 1.3.9 DLL: 39 places changed, old colours gone, an altered DLL refused unchanged.
-- In game (Skyrim 1.7.104, Custom Markers 1.3.9): both plugins load and the log reports all 39 changes. Final look check pending.
+- In game (Skyrim 1.7.104, Custom Markers 1.3.9): both plugins load and the log reports all 39 changes. The scrollbar, settings window and cursor match Untarnished UI.
 
 ## Credits and Permissions
 
