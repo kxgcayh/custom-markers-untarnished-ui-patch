@@ -1,0 +1,19 @@
+name = "CustomMarkersUntarnishedUIPatch"
+display_name = "Custom Markers - Untarnished UI Patch"
+version = "0.3.0"
+description = "Recolours Custom Markers - Mini Map - Loot Beams to match Untarnished UI. CustomMarkers.dll on disk is not changed."
+
+# archive path = source path; build/ is written by: python3 build.py (without --ini, so that no personal settings are packed)
+[files]
+"SKSE/Plugins/CustomMarkersUntarnished.dll" = "build/CustomMarkersUntarnished.dll"
+"SKSE/Plugins/CustomMarkers.ini" = "build/CustomMarkers.ini"
+"SKSE/Plugins/CustomMarkersUntarnished-LICENSE.txt" = "LICENSE"
+
+[nexus]
+mod_id = 0         # set after the page exists
+file_id = 0        # set after the first upload on the website
+category = "main"
+mod_category = 84  # Patches
+
+[github]
+repo = "kxgcayh/custom-markers-untarnished-ui-patch"
