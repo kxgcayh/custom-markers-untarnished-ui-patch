@@ -39,10 +39,8 @@ See `BUILDING.md`.
 
 This patch contains no files from either mod.
 
-- [Custom Markers - Mini Map - Loot Beams](https://www.nexusmods.com/skyrimspecialedition/mods/191027) by rijosan: not granted on the Nexus page for this kind of patch
+- [Custom Markers - Mini Map - Loot Beams](https://www.nexusmods.com/skyrimspecialedition/mods/191027) by rijosan: permission to share this patch on Nexus and GitHub given by private message, 2026-12-16
 - [Untarnished UI](https://www.nexusmods.com/skyrimspecialedition/mods/75188) by Vor: only its colours are matched, no permission needed
-
-Permission still needed: Custom Markers - Mini Map - Loot Beams.
 
 ## License
 
