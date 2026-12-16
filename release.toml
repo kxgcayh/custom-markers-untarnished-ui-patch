@@ -10,8 +10,8 @@ description = "Recolours Custom Markers - Mini Map - Loot Beams to match Untarni
 "SKSE/Plugins/CustomMarkersUntarnished-LICENSE.txt" = "LICENSE"
 
 [nexus]
-mod_id = 0         # set after the page exists
-file_id = 0        # set after the first upload on the website
+mod_id = 203441
+file_id = 8615223  # the file group (groupId) that gets new versions, not the id in the file's URL (858365)
 category = "main"
 mod_category = 84  # Patches
 
