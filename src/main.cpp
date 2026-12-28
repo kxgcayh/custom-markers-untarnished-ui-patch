@@ -8,7 +8,7 @@
 #include "recolor.h"
 
 #define PLUGIN_NAME "CustomMarkersUntarnished"
-static constexpr std::uint32_t kPluginVersion = (0u << 24) | (3u << 16);  // 0.3.0
+static constexpr std::uint32_t kPluginVersion = (0u << 24) | (4u << 16) | (3u << 4);  // 0.4.3
 
 // Layouts from SKSE's PluginAPI.h.
 struct PluginVersionData
@@ -87,11 +87,11 @@ static void OnMessage(Message* a_msg)
 	}
 	const auto r = recolor::Apply(image, Write);
 	if (r.ok)
-		Log("OK: %d colours changed in CustomMarkers.dll (memory only).", r.changed);
+		Log("OK: %d colours changed in CustomMarkers.dll %s (memory only).", r.changed, r.version);
 	else if (r.changed)
 		Log("ERROR: stopped at '%s' after %d changes (memory protection).", r.failed, r.changed);
 	else
-		Log("SKIPPED: '%s' found %d times, expected %d. This Custom Markers version is not supported; nothing was changed.",
+		Log("SKIPPED: '%s' found %d times, expected %d. This Custom Markers version is not supported (known: 1.3.9, 1.4.0); nothing was changed.",
 			r.failed, r.found, r.expected);
 }
 
@@ -105,7 +105,7 @@ extern "C" __declspec(dllexport) bool SKSEPlugin_Query(const SKSEInterface* a_sk
 
 extern "C" __declspec(dllexport) bool SKSEPlugin_Load(const SKSEInterface* a_skse)
 {
-	Log(PLUGIN_NAME " 0.3.0");
+	Log(PLUGIN_NAME " 0.4.3");
 	auto* messaging = static_cast<Messaging*>(a_skse->QueryInterface(kInterfaceMessaging));
 	if (!messaging || !messaging->RegisterListener(a_skse->GetPluginHandle(), "SKSE", OnMessage)) {
 		Log("ERROR: could not register for SKSE messages.");

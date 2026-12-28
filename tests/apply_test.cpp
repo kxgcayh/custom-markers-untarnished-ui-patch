@@ -23,7 +23,8 @@ int main(int argc, char** argv)
 	if (argc > 3) { std::uint8_t* h; auto r = recolor::Section(m.data(), ".rdata"); recolor::FindData(r, recolor::kCursorFrom, 8, 4, h); h[0] ^= 1; }
 	const auto before = m;
 	const auto r = recolor::Apply(m.data(), Write);
-	std::printf("ok=%d changed=%d failed=%s untouched=%d\n", r.ok, r.changed, r.failed ? r.failed : "-", m == before);
+	std::printf("ok=%d changed=%d failed=%s untouched=%d version=%s\n", r.ok, r.changed, r.failed ? r.failed : "-", m == before,
+	            r.version ? r.version : "-");
 	f = std::fopen(argv[2], "wb"); std::fwrite(before.data(), 1, m.size(), f); std::fwrite(m.data(), 1, m.size(), f); std::fclose(f);
 	return 0;
 }
